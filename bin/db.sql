@@ -1,4 +1,4 @@
--- Active: 1764591940568@@127.0.0.1@3306@smsdb
+-- Active: 1764591940568@@127.0.0.1@3306@studentmanagementdb
 CREATE DATABASE studentmanagementdb;
 USE studentmanagementdb;
 
